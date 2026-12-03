@@ -1,0 +1,30 @@
+/_nuxt/builds/meta/*
+  cache-control: public, max-age=31536000, immutable
+/__sitemap__/id-ID.xml/_payload.json
+  Content-Type: text/xml; charset=UTF-8
+  Cache-Control: public, max-age=600, must-revalidate
+  X-Sitemap-Prerendered: 2026-12-03T15:41:26.858Z
+/__sitemap__/en-US.xml/_payload.json
+  Content-Type: text/xml; charset=UTF-8
+  Cache-Control: public, max-age=600, must-revalidate
+  X-Sitemap-Prerendered: 2026-12-03T15:41:26.858Z
+/__sitemap__/id-ID.xml
+  Content-Type: text/xml; charset=UTF-8
+  Cache-Control: public, max-age=600, must-revalidate
+  X-Sitemap-Prerendered: 2026-12-03T15:41:26.858Z
+/__sitemap__/en-US.xml
+  Content-Type: text/xml; charset=UTF-8
+  Cache-Control: public, max-age=600, must-revalidate
+  X-Sitemap-Prerendered: 2026-12-03T15:41:26.858Z
+/_nuxt/builds/*
+  cache-control: public, max-age=1, immutable
+/sitemap_index.xml/_payload.json
+  Content-Type: text/xml; charset=UTF-8
+  Cache-Control: public, max-age=600, must-revalidate
+  X-Sitemap-Prerendered: 2026-12-03T15:41:26.858Z
+/sitemap_index.xml
+  Content-Type: text/xml; charset=UTF-8
+  Cache-Control: public, max-age=600, must-revalidate
+  X-Sitemap-Prerendered: 2026-12-03T15:41:26.858Z
+/_nuxt/*
+  cache-control: public, max-age=31536000, immutable

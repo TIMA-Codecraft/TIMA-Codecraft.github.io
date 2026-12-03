@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd http://www.google.com/schemas/sitemap-image/1.1 http://www.google.com/schemas/sitemap-image/1.1/sitemap-image.xsd" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+    <url>
+        <loc>https://timacodecraft.com/en</loc>
+        <xhtml:link rel="alternate" hreflang="id-ID" href="https://timacodecraft.com/" />
+        <xhtml:link rel="alternate" hreflang="en-US" href="https://timacodecraft.com/en" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://timacodecraft.com/" />
+    </url>
+    <url>
+        <loc>https://timacodecraft.com/en/about</loc>
+        <xhtml:link rel="alternate" hreflang="id-ID" href="https://timacodecraft.com/about" />
+        <xhtml:link rel="alternate" hreflang="en-US" href="https://timacodecraft.com/en/about" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://timacodecraft.com/about" />
+    </url>
+    <url>
+        <loc>https://timacodecraft.com/en/blog</loc>
+        <xhtml:link rel="alternate" hreflang="id-ID" href="https://timacodecraft.com/blog" />
+        <xhtml:link rel="alternate" hreflang="en-US" href="https://timacodecraft.com/en/blog" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://timacodecraft.com/blog" />
+    </url>
+    <url>
+        <loc>https://timacodecraft.com/en/contact</loc>
+        <xhtml:link rel="alternate" hreflang="id-ID" href="https://timacodecraft.com/contact" />
+        <xhtml:link rel="alternate" hreflang="en-US" href="https://timacodecraft.com/en/contact" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://timacodecraft.com/contact" />
+    </url>
+    <url>
+        <loc>https://timacodecraft.com/en/faq</loc>
+        <xhtml:link rel="alternate" hreflang="id-ID" href="https://timacodecraft.com/faq" />
+        <xhtml:link rel="alternate" hreflang="en-US" href="https://timacodecraft.com/en/faq" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://timacodecraft.com/faq" />
+    </url>
+    <url>
+        <loc>https://timacodecraft.com/en/portfolio</loc>
+        <xhtml:link rel="alternate" hreflang="id-ID" href="https://timacodecraft.com/portfolio" />
+        <xhtml:link rel="alternate" hreflang="en-US" href="https://timacodecraft.com/en/portfolio" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://timacodecraft.com/portfolio" />
+    </url>
+    <url>
+        <loc>https://timacodecraft.com/en/pricing</loc>
+        <xhtml:link rel="alternate" hreflang="id-ID" href="https://timacodecraft.com/pricing" />
+        <xhtml:link rel="alternate" hreflang="en-US" href="https://timacodecraft.com/en/pricing" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://timacodecraft.com/pricing" />
+    </url>
+    <url>
+        <loc>https://timacodecraft.com/en/privacy-policy</loc>
+        <xhtml:link rel="alternate" hreflang="id-ID" href="https://timacodecraft.com/privacy-policy" />
+        <xhtml:link rel="alternate" hreflang="en-US" href="https://timacodecraft.com/en/privacy-policy" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://timacodecraft.com/privacy-policy" />
+    </url>
+    <url>
+        <loc>https://timacodecraft.com/en/products</loc>
+        <xhtml:link rel="alternate" hreflang="id-ID" href="https://timacodecraft.com/products" />
+        <xhtml:link rel="alternate" hreflang="en-US" href="https://timacodecraft.com/en/products" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://timacodecraft.com/products" />
+    </url>
+    <url>
+        <loc>https://timacodecraft.com/en/services</loc>
+        <xhtml:link rel="alternate" hreflang="id-ID" href="https://timacodecraft.com/services" />
+        <xhtml:link rel="alternate" hreflang="en-US" href="https://timacodecraft.com/en/services" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://timacodecraft.com/services" />
+    </url>
+    <url>
+        <loc>https://timacodecraft.com/en/terms-of-service</loc>
+        <xhtml:link rel="alternate" hreflang="id-ID" href="https://timacodecraft.com/terms-of-service" />
+        <xhtml:link rel="alternate" hreflang="en-US" href="https://timacodecraft.com/en/terms-of-service" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://timacodecraft.com/terms-of-service" />
+    </url>
+    <url>
+        <loc>https://timacodecraft.com/en/blog/archive</loc>
+        <xhtml:link rel="alternate" hreflang="id-ID" href="https://timacodecraft.com/blog/archive" />
+        <xhtml:link rel="alternate" hreflang="en-US" href="https://timacodecraft.com/en/blog/archive" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://timacodecraft.com/blog/archive" />
+    </url>
+    <url>
+        <loc>https://timacodecraft.com/en/blog/biaya-membuat-website</loc>
+        <lastmod>2026-08-09</lastmod>
+        <xhtml:link rel="alternate" href="https://timacodecraft.com/blog/biaya-membuat-website" hreflang="x-default" />
+        <xhtml:link rel="alternate" href="https://timacodecraft.com/blog/biaya-membuat-website" hreflang="id-ID" />
+        <xhtml:link rel="alternate" href="https://timacodecraft.com/en/blog/biaya-membuat-website" hreflang="en-US" />
+    </url>
+    <url>
+        <loc>https://timacodecraft.com/en/blog/checklist-rilis-aplikasi</loc>
+        <lastmod>2026-09-13</lastmod>
+        <xhtml:link rel="alternate" href="https://timacodecraft.com/blog/checklist-rilis-aplikasi" hreflang="x-default" />
+        <xhtml:link rel="alternate" href="https://timacodecraft.com/blog/checklist-rilis-aplikasi" hreflang="id-ID" />
+        <xhtml:link rel="alternate" href="https://timacodecraft.com/en/blog/checklist-rilis-aplikasi" hreflang="en-US" />
+    </url>
+    <url>
+        <loc>https://timacodecraft.com/en/blog/desain-ui-ux-untuk-konversi</loc>
+        <lastmod>2026-05-03</lastmod>
+        <xhtml:link rel="alternate" href="https://timacodecraft.com/blog/desain-ui-ux-untuk-konversi" hreflang="x-default" />
+        <xhtml:link rel="alternate" href="https://timacodecraft.com/blog/desain-ui-ux-untuk-konversi" hreflang="id-ID" />
+        <xhtml:link rel="alternate" href="https://timacodecraft.com/en/blog/desain-ui-ux-untuk-konversi" hreflang="en-US" />
+    </url>
+    <url>
+        <loc>https://timacodecraft.com/en/blog/memilih-tech-stack-produk-digital</loc>
+        <lastmod>2026-06-28</lastmod>
+        <xhtml:link rel="alternate" href="https://timacodecraft.com/blog/memilih-tech-stack-produk-digital" hreflang="x-default" />
+        <xhtml:link rel="alternate" href="https://timacodecraft.com/blog/memilih-tech-stack-produk-digital" hreflang="id-ID" />
+        <xhtml:link rel="alternate" href="https://timacodecraft.com/en/blog/memilih-tech-stack-produk-digital" hreflang="en-US" />
+    </url>
+    <url>
+        <loc>https://timacodecraft.com/en/blog/mengapa-umkm-perlu-website</loc>
+        <lastmod>2026-06-07</lastmod>
+        <xhtml:link rel="alternate" href="https://timacodecraft.com/blog/mengapa-umkm-perlu-website" hreflang="x-default" />
+        <xhtml:link rel="alternate" href="https://timacodecraft.com/blog/mengapa-umkm-perlu-website" hreflang="id-ID" />
+        <xhtml:link rel="alternate" href="https://timacodecraft.com/en/blog/mengapa-umkm-perlu-website" hreflang="en-US" />
+    </url>
+    <url>
+        <loc>https://timacodecraft.com/en/blog/mengenal-vue-3</loc>
+        <lastmod>2026-05-17</lastmod>
+        <xhtml:link rel="alternate" href="https://timacodecraft.com/blog/mengenal-vue-3" hreflang="x-default" />
+        <xhtml:link rel="alternate" href="https://timacodecraft.com/blog/mengenal-vue-3" hreflang="id-ID" />
+        <xhtml:link rel="alternate" href="https://timacodecraft.com/en/blog/mengenal-vue-3" hreflang="en-US" />
+    </url>
+    <url>
+        <loc>https://timacodecraft.com/en/blog/optimalisasi-kecepatan-website</loc>
+        <lastmod>2026-05-10</lastmod>
+        <xhtml:link rel="alternate" href="https://timacodecraft.com/blog/optimalisasi-kecepatan-website" hreflang="x-default" />
+        <xhtml:link rel="alternate" href="https://timacodecraft.com/blog/optimalisasi-kecepatan-website" hreflang="id-ID" />
+        <xhtml:link rel="alternate" href="https://timacodecraft.com/en/blog/optimalisasi-kecepatan-website" hreflang="en-US" />
+    </url>
+    <url>
+        <loc>https://timacodecraft.com/en/blog/panduan-integrasi-payment-gateway</loc>
+        <lastmod>2026-07-19</lastmod>
+        <xhtml:link rel="alternate" href="https://timacodecraft.com/blog/panduan-integrasi-payment-gateway" hreflang="x-default" />
+        <xhtml:link rel="alternate" href="https://timacodecraft.com/blog/panduan-integrasi-payment-gateway" hreflang="id-ID" />
+        <xhtml:link rel="alternate" href="https://timacodecraft.com/en/blog/panduan-integrasi-payment-gateway" hreflang="en-US" />
+    </url>
+    <url>
+        <loc>https://timacodecraft.com/en/blog/seo-teknis-website-baru</loc>
+        <lastmod>2026-10-04</lastmod>
+        <xhtml:link rel="alternate" href="https://timacodecraft.com/blog/seo-teknis-website-baru" hreflang="x-default" />
+        <xhtml:link rel="alternate" href="https://timacodecraft.com/blog/seo-teknis-website-baru" hreflang="id-ID" />
+        <xhtml:link rel="alternate" href="https://timacodecraft.com/en/blog/seo-teknis-website-baru" hreflang="en-US" />
+    </url>
+    <url>
+        <loc>https://timacodecraft.com/en/blog/sidesa-transformasi-digital-desa</loc>
+        <lastmod>2026-10-14</lastmod>
+        <xhtml:link rel="alternate" href="https://timacodecraft.com/blog/sidesa-transformasi-digital-desa" hreflang="x-default" />
+        <xhtml:link rel="alternate" href="https://timacodecraft.com/blog/sidesa-transformasi-digital-desa" hreflang="id-ID" />
+        <xhtml:link rel="alternate" href="https://timacodecraft.com/en/blog/sidesa-transformasi-digital-desa" hreflang="en-US" />
+    </url>
+    <url>
+        <loc>https://timacodecraft.com/en/portfolio/app-kas</loc>
+        <xhtml:link rel="alternate" href="https://timacodecraft.com/portfolio/app-kas" hreflang="x-default" />
+        <xhtml:link rel="alternate" href="https://timacodecraft.com/portfolio/app-kas" hreflang="id-ID" />
+        <xhtml:link rel="alternate" href="https://timacodecraft.com/en/portfolio/app-kas" hreflang="en-US" />
+    </url>
+    <url>
+        <loc>https://timacodecraft.com/en/portfolio/company-profile</loc>
+        <xhtml:link rel="alternate" href="https://timacodecraft.com/portfolio/company-profile" hreflang="x-default" />
+        <xhtml:link rel="alternate" href="https://timacodecraft.com/portfolio/company-profile" hreflang="id-ID" />
+        <xhtml:link rel="alternate" href="https://timacodecraft.com/en/portfolio/company-profile" hreflang="en-US" />
+    </url>
+    <url>
+        <loc>https://timacodecraft.com/en/portfolio/presensi-hr</loc>
+        <xhtml:link rel="alternate" href="https://timacodecraft.com/portfolio/presensi-hr" hreflang="x-default" />
+        <xhtml:link rel="alternate" href="https://timacodecraft.com/portfolio/presensi-hr" hreflang="id-ID" />
+        <xhtml:link rel="alternate" href="https://timacodecraft.com/en/portfolio/presensi-hr" hreflang="en-US" />
+    </url>
+    <url>
+        <loc>https://timacodecraft.com/en/portfolio/rentalin-app</loc>
+        <xhtml:link rel="alternate" href="https://timacodecraft.com/portfolio/rentalin-app" hreflang="x-default" />
+        <xhtml:link rel="alternate" href="https://timacodecraft.com/portfolio/rentalin-app" hreflang="id-ID" />
+        <xhtml:link rel="alternate" href="https://timacodecraft.com/en/portfolio/rentalin-app" hreflang="en-US" />
+    </url>
+    <url>
+        <loc>https://timacodecraft.com/en/portfolio/sidesa</loc>
+        <xhtml:link rel="alternate" href="https://timacodecraft.com/portfolio/sidesa" hreflang="x-default" />
+        <xhtml:link rel="alternate" href="https://timacodecraft.com/portfolio/sidesa" hreflang="id-ID" />
+        <xhtml:link rel="alternate" href="https://timacodecraft.com/en/portfolio/sidesa" hreflang="en-US" />
+    </url>
+    <url>
+        <loc>https://timacodecraft.com/en/portfolio/smart-pos</loc>
+        <xhtml:link rel="alternate" href="https://timacodecraft.com/portfolio/smart-pos" hreflang="x-default" />
+        <xhtml:link rel="alternate" href="https://timacodecraft.com/portfolio/smart-pos" hreflang="id-ID" />
+        <xhtml:link rel="alternate" href="https://timacodecraft.com/en/portfolio/smart-pos" hreflang="en-US" />
+    </url>
+    <url>
+        <loc>https://timacodecraft.com/en/products/app-kas</loc>
+        <xhtml:link rel="alternate" href="https://timacodecraft.com/products/app-kas" hreflang="x-default" />
+        <xhtml:link rel="alternate" href="https://timacodecraft.com/products/app-kas" hreflang="id-ID" />
+        <xhtml:link rel="alternate" href="https://timacodecraft.com/en/products/app-kas" hreflang="en-US" />
+    </url>
+    <url>
+        <loc>https://timacodecraft.com/en/products/rental-app</loc>
+        <xhtml:link rel="alternate" href="https://timacodecraft.com/products/rental-app" hreflang="x-default" />
+        <xhtml:link rel="alternate" href="https://timacodecraft.com/products/rental-app" hreflang="id-ID" />
+        <xhtml:link rel="alternate" href="https://timacodecraft.com/en/products/rental-app" hreflang="en-US" />
+    </url>
+    <url>
+        <loc>https://timacodecraft.com/en/products/sidesa</loc>
+        <xhtml:link rel="alternate" href="https://timacodecraft.com/products/sidesa" hreflang="x-default" />
+        <xhtml:link rel="alternate" href="https://timacodecraft.com/products/sidesa" hreflang="id-ID" />
+        <xhtml:link rel="alternate" href="https://timacodecraft.com/en/products/sidesa" hreflang="en-US" />
+    </url>
+</urlset>
+<!-- XML Sitemap generated by @nuxtjs/sitemap v9.2.0 at 2026-12-03T15:41:40.797Z -->

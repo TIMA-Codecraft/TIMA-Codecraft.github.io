@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>TIMA Codecraft — Blog</title>
+    <link>https://timacodecraft.com/en/blog</link>
+    <atom:link href="https://timacodecraft.com/en/rss.xml" rel="self" type="application/rss+xml"/>
+    <description>Insights, tips, and stories about web development, mobile, UI/UX, and digital transformation from the TIMA Codecraft team.</description>
+    <language>en</language>
+    <lastBuildDate>Thu, 03 Dec 2026 15:41:41 GMT</lastBuildDate>
+    <item>
+      <title>SiDesa — Digital Transformation of Modern Village Governance and Public Services</title>
+      <link>https://timacodecraft.com/en/blog/sidesa-transformasi-digital-desa</link>
+      <guid isPermaLink="true">https://timacodecraft.com/en/blog/sidesa-transformasi-digital-desa</guid>
+      <pubDate>Wed, 14 Oct 2026 00:00:00 GMT</pubDate>
+      <description>How SiDesa helps village governments digitize resident administration, speed up citizen document services, and realize inclusive public transparency.</description>
+    </item>
+    <item>
+      <title>Technical SEO for a New Website: An Often-Missed Checklist</title>
+      <link>https://timacodecraft.com/en/blog/seo-teknis-website-baru</link>
+      <guid isPermaLink="true">https://timacodecraft.com/en/blog/seo-teknis-website-baru</guid>
+      <pubDate>Sun, 04 Oct 2026 00:00:00 GMT</pubDate>
+      <description>Heading structure, canonicals, sitemaps, metadata, structured data, and Search Console — the technical steps that determine whether your new website can be found.</description>
+    </item>
+    <item>
+      <title>App Release Readiness Checklist: 12 Things Before You Launch</title>
+      <link>https://timacodecraft.com/en/blog/checklist-rilis-aplikasi</link>
+      <guid isPermaLink="true">https://timacodecraft.com/en/blog/checklist-rilis-aplikasi</guid>
+      <pubDate>Sun, 13 Sep 2026 00:00:00 GMT</pubDate>
+      <description>From backups that have been restore-tested to error monitoring and a privacy policy page — a practical checklist before real users start using your app.</description>
+    </item>
+    <item>
+      <title>How Much Does a Business Website Cost? Understanding the Components</title>
+      <link>https://timacodecraft.com/en/blog/biaya-membuat-website</link>
+      <guid isPermaLink="true">https://timacodecraft.com/en/blog/biaya-membuat-website</guid>
+      <pubDate>Sun, 09 Aug 2026 00:00:00 GMT</pubDate>
+      <description>Domain, hosting, licenses, build services, maintenance — separate one-time costs from ongoing costs, plus the questions you should ask before requesting a quote.</description>
+    </item>
+    <item>
+      <title>Payment Gateway Integration Guide for Apps in Indonesia</title>
+      <link>https://timacodecraft.com/en/blog/panduan-integrasi-payment-gateway</link>
+      <guid isPermaLink="true">https://timacodecraft.com/en/blog/panduan-integrasi-payment-gateway</guid>
+      <pubDate>Sun, 19 Jul 2026 00:00:00 GMT</pubDate>
+      <description>Bank VAs, e-wallets, QRIS, and cards — how to choose and integrate a payment gateway (Midtrans/Xendit) with secure webhook flows and correct reconciliation.</description>
+    </item>
+    <item>
+      <title>Choosing a Tech Stack for Digital Products: Web, Mobile, or Both</title>
+      <link>https://timacodecraft.com/en/blog/memilih-tech-stack-produk-digital</link>
+      <guid isPermaLink="true">https://timacodecraft.com/en/blog/memilih-tech-stack-produk-digital</guid>
+      <pubDate>Sun, 28 Jun 2026 00:00:00 GMT</pubDate>
+      <description>Nuxt, Laravel, Flutter, or WordPress? An honest guide to choosing technology based on business needs, budget, and long-term plans — not trends.</description>
+    </item>
+    <item>
+      <title>Why SMEs Need a Professional Website (and Not Just Social Media)</title>
+      <link>https://timacodecraft.com/en/blog/mengapa-umkm-perlu-website</link>
+      <guid isPermaLink="true">https://timacodecraft.com/en/blog/mengapa-umkm-perlu-website</guid>
+      <pubDate>Sun, 07 Jun 2026 00:00:00 GMT</pubDate>
+      <description>Social media matters, but it is not yours. Learn why a professional website is the digital foundation for SMEs that want to grow and be found on Google.</description>
+    </item>
+    <item>
+      <title>Getting to Know Vue 3 — A Modern Framework for Web Development</title>
+      <link>https://timacodecraft.com/en/blog/mengenal-vue-3</link>
+      <guid isPermaLink="true">https://timacodecraft.com/en/blog/mengenal-vue-3</guid>
+      <pubDate>Sun, 17 May 2026 00:00:00 GMT</pubDate>
+      <description>Vue 3 arrives with the Composition API, faster performance, and better TypeScript support. Here is why we choose Vue 3 for client projects.</description>
+    </item>
+    <item>
+      <title>5 Ways to Optimize Website Speed for SEO &amp; Conversion</title>
+      <link>https://timacodecraft.com/en/blog/optimalisasi-kecepatan-website</link>
+      <guid isPermaLink="true">https://timacodecraft.com/en/blog/optimalisasi-kecepatan-website</guid>
+      <pubDate>Sun, 10 May 2026 00:00:00 GMT</pubDate>
+      <description>Website speed affects SEO ranking and conversion rates. Learn 5 practical ways to optimize your website&apos;s performance.</description>
+    </item>
+    <item>
+      <title>UI/UX Design That Increases Business Conversion</title>
+      <link>https://timacodecraft.com/en/blog/desain-ui-ux-untuk-konversi</link>
+      <guid isPermaLink="true">https://timacodecraft.com/en/blog/desain-ui-ux-untuk-konversi</guid>
+      <pubDate>Sun, 03 May 2026 00:00:00 GMT</pubDate>
+      <description>Good design is not just about aesthetics. Learn UI/UX design principles proven to increase conversion and user retention.</description>
+    </item>
+  </channel>
+</rss>
