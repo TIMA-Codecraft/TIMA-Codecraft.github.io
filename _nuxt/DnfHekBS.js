@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{R as e,c as t,s as n,v as r}from"#entry";var i=`https://timacodecraft.com`;function a(e){return e===`en`?`${i}/en`:i}function o({locale:e,items:t=[]}){let n=a(e);return{"@context":`https://schema.org`,"@type":`BreadcrumbList`,itemListElement:t.map((e,t)=>{let r=e.path||`/`;return{"@type":`ListItem`,position:t+1,name:e.name,item:r===`/`?n:`${n}${r}`}})}}function s(i){let{locale:a}=n(),s=r(()=>o({locale:a.value,items:e(i)||[]}));return t(()=>({script:[{type:`application/ld+json`,children:JSON.stringify(s.value)}]})),s}export{s as t};
